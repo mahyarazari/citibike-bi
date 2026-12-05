@@ -1,0 +1,215 @@
+run_id,run_time_utc,scope,entity,rule,action,rows_affected,rows_in,rows_out,note,run_time_utc_ny
+20261125T181354Z-f347e8,2026-11-25T18:13:54.000000+0000,live,station_info,I01 non-public region (8D / IC HQ / testzone),REMOVE,0,2519,2519,"",2026-11-25T13:13:54.000000
+20261125T181354Z-f347e8,2026-11-25T18:13:54.000000+0000,live,station_info,I01b out-of-scope region (Jersey City / Hoboken),REMOVE,106,2519,2413,"",2026-11-25T13:13:54.000000
+20261125T181354Z-f347e8,2026-11-25T18:13:54.000000+0000,live,station_info,I02 test/depot/lab station name,REMOVE,0,2413,2413,"",2026-11-25T13:13:54.000000
+20261125T181354Z-f347e8,2026-11-25T18:13:54.000000+0000,live,station_info,I03 missing short_name (cannot join trips),REMOVE,0,2413,2413,"",2026-11-25T13:13:54.000000
+20261125T181354Z-f347e8,2026-11-25T18:13:54.000000+0000,live,station_info,I04 duplicate short_name,REMOVE,0,2413,2413,"",2026-11-25T13:13:54.000000
+20261125T181354Z-f347e8,2026-11-25T18:13:54.000000+0000,live,station_status,S01 station not installed,REMOVE,44,2519,2475,"",2026-11-25T13:13:54.000000
+20261125T181354Z-f347e8,2026-11-25T18:13:54.000000+0000,live,station_status,S02 stale status (> 60 min old),REMOVE,20,2475,2455,"",2026-11-25T13:13:54.000000
+20261125T184333Z-a459e5,2026-11-25T18:43:33.000000+0000,live,station_info,I01 non-public region (8D / IC HQ / testzone),REMOVE,0,2519,2519,"",2026-11-25T13:43:33.000000
+20261125T184333Z-a459e5,2026-11-25T18:43:33.000000+0000,live,station_info,I01b out-of-scope region (Jersey City / Hoboken),REMOVE,106,2519,2413,"",2026-11-25T13:43:33.000000
+20261125T184333Z-a459e5,2026-11-25T18:43:33.000000+0000,live,station_info,I02 test/depot/lab station name,REMOVE,0,2413,2413,"",2026-11-25T13:43:33.000000
+20261125T184333Z-a459e5,2026-11-25T18:43:33.000000+0000,live,station_info,I03 missing short_name (cannot join trips),REMOVE,0,2413,2413,"",2026-11-25T13:43:33.000000
+20261125T184333Z-a459e5,2026-11-25T18:43:33.000000+0000,live,station_info,I04 duplicate short_name,REMOVE,0,2413,2413,"",2026-11-25T13:43:33.000000
+20261125T184333Z-a459e5,2026-11-25T18:43:33.000000+0000,live,station_status,S01 station not installed,REMOVE,44,2519,2475,"",2026-11-25T13:43:33.000000
+20261125T184333Z-a459e5,2026-11-25T18:43:33.000000+0000,live,station_status,S02 stale status (> 60 min old),REMOVE,18,2475,2457,"",2026-11-25T13:43:33.000000
+20261125T184333Z-a459e5,2026-11-25T18:43:33.000000+0000,trips 202610,trips,R01 duplicate ride_id,REMOVE,0,5088365,5088365,"",2026-11-25T13:43:33.000000
+20261125T184333Z-a459e5,2026-11-25T18:43:33.000000+0000,trips 202610,trips,R02 unparseable timestamp,REMOVE,0,5088365,5088365,"",2026-11-25T13:43:33.000000
+20261125T184333Z-a459e5,2026-11-25T18:43:33.000000+0000,trips 202610,trips,R03 duration < 1 min (false start),REMOVE,0,5088365,5088365,"",2026-11-25T13:43:33.000000
+20261125T184333Z-a459e5,2026-11-25T18:43:33.000000+0000,trips 202610,trips,R04 duration > 24 h (lost/unreturned),REMOVE,967,5088365,5087398,"",2026-11-25T13:43:33.000000
+20261125T184333Z-a459e5,2026-11-25T18:43:33.000000+0000,trips 202610,trips,R05a station id with trailing '_' repaired,FIX,5656,5087398,5087398,"",2026-11-25T13:43:33.000000
+20261125T184333Z-a459e5,2026-11-25T18:43:33.000000+0000,trips 202610,trips,R05 missing start station,REMOVE,2879,5087398,5084519,"",2026-11-25T13:43:33.000000
+20261125T184333Z-a459e5,2026-11-25T18:43:33.000000+0000,trips 202610,trips,R06 missing end station (unreturned),FLAG,12966,5084519,5084519,"",2026-11-25T13:43:33.000000
+20261125T184333Z-a459e5,2026-11-25T18:43:33.000000+0000,trips 202610,trips,R07 test/depot/lab/internal or out-of-scope station,REMOVE,1466,5084519,5083053,"names: lab, test, depot, warehouse, mobile station, nycbs, shop, mechanics, loading docks, charging | ids: ^SYS|^1234\.56$|^JC|^HB",2026-11-25T13:43:33.000000
+20261125T184333Z-a459e5,2026-11-25T18:43:33.000000+0000,trips 202610,trips,R08 coordinates outside NYC bbox,FLAG,0,5083053,5083053,values set to null,2026-11-25T13:43:33.000000
+20261125T184333Z-a459e5,2026-11-25T18:43:33.000000+0000,trips 202610,trips,R09 implausible speed > 40 km/h (classic),FLAG,1,5083053,5083053,distance set to null,2026-11-25T13:43:33.000000
+20261125T184333Z-a459e5,2026-11-25T18:43:33.000000+0000,trips 202610,trips,R10 station id not in GBFS short_name,FLAG,26691,5083053,5083053,6 distinct ids (retired/temporary stations),2026-11-25T13:43:33.000000
+20261125T191819Z-c1b149,2026-11-25T19:18:19.000000+0000,live,station_info,I01 non-public region (8D / IC HQ / testzone),REMOVE,0,2519,2519,"",2026-11-25T14:18:19.000000
+20261125T191819Z-c1b149,2026-11-25T19:18:19.000000+0000,live,station_info,I01b out-of-scope region (Jersey City / Hoboken),REMOVE,106,2519,2413,"",2026-11-25T14:18:19.000000
+20261125T191819Z-c1b149,2026-11-25T19:18:19.000000+0000,live,station_info,I02 test/depot/lab station name,REMOVE,0,2413,2413,"",2026-11-25T14:18:19.000000
+20261125T191819Z-c1b149,2026-11-25T19:18:19.000000+0000,live,station_info,I03 missing short_name (cannot join trips),REMOVE,0,2413,2413,"",2026-11-25T14:18:19.000000
+20261125T191819Z-c1b149,2026-11-25T19:18:19.000000+0000,live,station_info,I04 duplicate short_name,REMOVE,0,2413,2413,"",2026-11-25T14:18:19.000000
+20261125T191819Z-c1b149,2026-11-25T19:18:19.000000+0000,live,station_status,S01 station not installed,REMOVE,44,2519,2475,"",2026-11-25T14:18:19.000000
+20261125T191819Z-c1b149,2026-11-25T19:18:19.000000+0000,live,station_status,S02 stale status (> 60 min old),REMOVE,18,2475,2457,"",2026-11-25T14:18:19.000000
+20261125T191925Z-113017,2026-11-25T19:19:25.000000+0000,live,station_info,I01 non-public region (8D / IC HQ / testzone),REMOVE,0,2519,2519,"",2026-11-25T14:19:25.000000
+20261125T191925Z-113017,2026-11-25T19:19:25.000000+0000,live,station_info,I01b out-of-scope region (Jersey City / Hoboken),REMOVE,106,2519,2413,"",2026-11-25T14:19:25.000000
+20261125T191925Z-113017,2026-11-25T19:19:25.000000+0000,live,station_info,I02 test/depot/lab station name,REMOVE,0,2413,2413,"",2026-11-25T14:19:25.000000
+20261125T191925Z-113017,2026-11-25T19:19:25.000000+0000,live,station_info,I03 missing short_name (cannot join trips),REMOVE,0,2413,2413,"",2026-11-25T14:19:25.000000
+20261125T191925Z-113017,2026-11-25T19:19:25.000000+0000,live,station_info,I04 duplicate short_name,REMOVE,0,2413,2413,"",2026-11-25T14:19:25.000000
+20261125T191925Z-113017,2026-11-25T19:19:25.000000+0000,live,station_status,S01 station not installed,REMOVE,44,2519,2475,"",2026-11-25T14:19:25.000000
+20261125T191925Z-113017,2026-11-25T19:19:25.000000+0000,live,station_status,S02 stale status (> 60 min old),REMOVE,18,2475,2457,"",2026-11-25T14:19:25.000000
+20261125T192633Z-4a4339,2026-11-25T19:26:33.000000+0000,live,station_info,I01 non-public region (8D / IC HQ / testzone),REMOVE,0,2519,2519,"",2026-11-25T14:26:33.000000
+20261125T192633Z-4a4339,2026-11-25T19:26:33.000000+0000,live,station_info,I01b out-of-scope region (Jersey City / Hoboken),REMOVE,106,2519,2413,"",2026-11-25T14:26:33.000000
+20261125T192633Z-4a4339,2026-11-25T19:26:33.000000+0000,live,station_info,I02 test/depot/lab station name,REMOVE,0,2413,2413,"",2026-11-25T14:26:33.000000
+20261125T192633Z-4a4339,2026-11-25T19:26:33.000000+0000,live,station_info,I03 missing short_name (cannot join trips),REMOVE,0,2413,2413,"",2026-11-25T14:26:33.000000
+20261125T192633Z-4a4339,2026-11-25T19:26:33.000000+0000,live,station_info,I04 duplicate short_name,REMOVE,0,2413,2413,"",2026-11-25T14:26:33.000000
+20261125T192633Z-4a4339,2026-11-25T19:26:33.000000+0000,live,station_status,S01 station not installed,REMOVE,44,2519,2475,"",2026-11-25T14:26:33.000000
+20261125T192633Z-4a4339,2026-11-25T19:26:33.000000+0000,live,station_status,S02 stale status (> 60 min old),REMOVE,18,2475,2457,"",2026-11-25T14:26:33.000000
+20261125T193115Z-2bcca0,2026-11-25T19:31:15.000000+0000,live,station_info,I01 non-public region (8D / IC HQ / testzone),REMOVE,0,2519,2519,"",
+20261125T193115Z-2bcca0,2026-11-25T19:31:15.000000+0000,live,station_info,I01b out-of-scope region (Jersey City / Hoboken),REMOVE,106,2519,2413,"",
+20261125T193115Z-2bcca0,2026-11-25T19:31:15.000000+0000,live,station_info,I02 test/depot/lab station name,REMOVE,0,2413,2413,"",
+20261125T193115Z-2bcca0,2026-11-25T19:31:15.000000+0000,live,station_info,I03 missing short_name (cannot join trips),REMOVE,0,2413,2413,"",
+20261125T193115Z-2bcca0,2026-11-25T19:31:15.000000+0000,live,station_info,I04 duplicate short_name,REMOVE,0,2413,2413,"",
+20261125T193115Z-2bcca0,2026-11-25T19:31:15.000000+0000,live,station_status,S01 station not installed,REMOVE,44,2519,2475,"",
+20261125T193115Z-2bcca0,2026-11-25T19:31:15.000000+0000,live,station_status,S02 stale status (> 60 min old),REMOVE,18,2475,2457,"",
+20261125T193649Z-a7bed7,2026-11-25T19:36:49.000000+0000,live,station_info,I01 non-public region (8D / IC HQ / testzone),REMOVE,0,2519,2519,"",
+20261125T193649Z-a7bed7,2026-11-25T19:36:49.000000+0000,live,station_info,I01b out-of-scope region (Jersey City / Hoboken),REMOVE,106,2519,2413,"",
+20261125T193649Z-a7bed7,2026-11-25T19:36:49.000000+0000,live,station_info,I02 test/depot/lab station name,REMOVE,0,2413,2413,"",
+20261125T193649Z-a7bed7,2026-11-25T19:36:49.000000+0000,live,station_info,I03 missing short_name (cannot join trips),REMOVE,0,2413,2413,"",
+20261125T193649Z-a7bed7,2026-11-25T19:36:49.000000+0000,live,station_info,I04 duplicate short_name,REMOVE,0,2413,2413,"",
+20261125T193649Z-a7bed7,2026-11-25T19:36:49.000000+0000,live,station_status,S01 station not installed,REMOVE,44,2519,2475,"",
+20261125T193649Z-a7bed7,2026-11-25T19:36:49.000000+0000,live,station_status,S02 stale status (> 60 min old),REMOVE,18,2475,2457,"",
+20261126T022246Z-e0844f,2026-11-26T02:22:46.000000+0000,live,station_info,I01 non-public region (8D / IC HQ / testzone),REMOVE,0,2519,2519,"",
+20261126T022246Z-e0844f,2026-11-26T02:22:46.000000+0000,live,station_info,I01b out-of-scope region (Jersey City / Hoboken),REMOVE,106,2519,2413,"",
+20261126T022246Z-e0844f,2026-11-26T02:22:46.000000+0000,live,station_info,I02 test/depot/lab station name,REMOVE,0,2413,2413,"",
+20261126T022246Z-e0844f,2026-11-26T02:22:46.000000+0000,live,station_info,I03 missing short_name (cannot join trips),REMOVE,0,2413,2413,"",
+20261126T022246Z-e0844f,2026-11-26T02:22:46.000000+0000,live,station_info,I04 duplicate short_name,REMOVE,0,2413,2413,"",
+20261126T022246Z-e0844f,2026-11-26T02:22:46.000000+0000,live,station_status,S01 station not installed,REMOVE,44,2519,2475,"",
+20261126T022246Z-e0844f,2026-11-26T02:22:46.000000+0000,live,station_status,S02 stale status (> 60 min old),REMOVE,19,2475,2456,"",
+20261126T111809Z-207009,2026-11-26T11:18:09.000000+0000,live,station_info,I01 non-public region (8D / IC HQ / testzone),REMOVE,0,2519,2519,"",
+20261126T111809Z-207009,2026-11-26T11:18:09.000000+0000,live,station_info,I01b out-of-scope region (Jersey City / Hoboken),REMOVE,106,2519,2413,"",
+20261126T111809Z-207009,2026-11-26T11:18:09.000000+0000,live,station_info,I02 test/depot/lab station name,REMOVE,0,2413,2413,"",
+20261126T111809Z-207009,2026-11-26T11:18:09.000000+0000,live,station_info,I03 missing short_name (cannot join trips),REMOVE,0,2413,2413,"",
+20261126T111809Z-207009,2026-11-26T11:18:09.000000+0000,live,station_info,I04 duplicate short_name,REMOVE,0,2413,2413,"",
+20261126T111809Z-207009,2026-11-26T11:18:09.000000+0000,live,station_status,S01 station not installed,REMOVE,44,2519,2475,"",
+20261126T111809Z-207009,2026-11-26T11:18:09.000000+0000,live,station_status,S02 stale status (> 60 min old),REMOVE,28,2475,2447,"",
+20261126T202405Z-489c5c,2026-11-26T20:24:05.000000+0000,live,station_info,I01 non-public region (8D / IC HQ / testzone),REMOVE,0,2519,2519,"",
+20261126T202405Z-489c5c,2026-11-26T20:24:05.000000+0000,live,station_info,I01b out-of-scope region (Jersey City / Hoboken),REMOVE,106,2519,2413,"",
+20261126T202405Z-489c5c,2026-11-26T20:24:05.000000+0000,live,station_info,I02 test/depot/lab station name,REMOVE,0,2413,2413,"",
+20261126T202405Z-489c5c,2026-11-26T20:24:05.000000+0000,live,station_info,I03 missing short_name (cannot join trips),REMOVE,0,2413,2413,"",
+20261126T202405Z-489c5c,2026-11-26T20:24:05.000000+0000,live,station_info,I04 duplicate short_name,REMOVE,0,2413,2413,"",
+20261126T202405Z-489c5c,2026-11-26T20:24:05.000000+0000,live,station_status,S01 station not installed,REMOVE,44,2519,2475,"",
+20261126T202405Z-489c5c,2026-11-26T20:24:05.000000+0000,live,station_status,S02 stale status (> 60 min old),REMOVE,16,2475,2459,"",
+20261127T030341Z-22a165,2026-11-27T03:03:41.000000+0000,live,station_info,I01 non-public region (8D / IC HQ / testzone),REMOVE,0,2519,2519,"",
+20261127T030341Z-22a165,2026-11-27T03:03:41.000000+0000,live,station_info,I01b out-of-scope region (Jersey City / Hoboken),REMOVE,106,2519,2413,"",
+20261127T030341Z-22a165,2026-11-27T03:03:41.000000+0000,live,station_info,I02 test/depot/lab station name,REMOVE,0,2413,2413,"",
+20261127T030341Z-22a165,2026-11-27T03:03:41.000000+0000,live,station_info,I03 missing short_name (cannot join trips),REMOVE,0,2413,2413,"",
+20261127T030341Z-22a165,2026-11-27T03:03:41.000000+0000,live,station_info,I04 duplicate short_name,REMOVE,0,2413,2413,"",
+20261127T030341Z-22a165,2026-11-27T03:03:41.000000+0000,live,station_status,S01 station not installed,REMOVE,44,2519,2475,"",
+20261127T030341Z-22a165,2026-11-27T03:03:41.000000+0000,live,station_status,S02 stale status (> 60 min old),REMOVE,24,2475,2451,"",
+20261127T125620Z-3155fb,2026-11-27T12:56:20.000000+0000,live,station_info,I01 non-public region (8D / IC HQ / testzone),REMOVE,0,2519,2519,"",
+20261127T125620Z-3155fb,2026-11-27T12:56:20.000000+0000,live,station_info,I01b out-of-scope region (Jersey City / Hoboken),REMOVE,106,2519,2413,"",
+20261127T125620Z-3155fb,2026-11-27T12:56:20.000000+0000,live,station_info,I02 test/depot/lab station name,REMOVE,0,2413,2413,"",
+20261127T125620Z-3155fb,2026-11-27T12:56:20.000000+0000,live,station_info,I03 missing short_name (cannot join trips),REMOVE,0,2413,2413,"",
+20261127T125620Z-3155fb,2026-11-27T12:56:20.000000+0000,live,station_info,I04 duplicate short_name,REMOVE,0,2413,2413,"",
+20261127T125620Z-3155fb,2026-11-27T12:56:20.000000+0000,live,station_status,S01 station not installed,REMOVE,44,2519,2475,"",
+20261127T125620Z-3155fb,2026-11-27T12:56:20.000000+0000,live,station_status,S02 stale status (> 60 min old),REMOVE,39,2475,2436,"",
+20261127T215004Z-0136dd,2026-11-27T21:50:04.000000+0000,live,station_info,I01 non-public region (8D / IC HQ / testzone),REMOVE,0,2519,2519,"",
+20261127T215004Z-0136dd,2026-11-27T21:50:04.000000+0000,live,station_info,I01b out-of-scope region (Jersey City / Hoboken),REMOVE,106,2519,2413,"",
+20261127T215004Z-0136dd,2026-11-27T21:50:04.000000+0000,live,station_info,I02 test/depot/lab station name,REMOVE,0,2413,2413,"",
+20261127T215004Z-0136dd,2026-11-27T21:50:04.000000+0000,live,station_info,I03 missing short_name (cannot join trips),REMOVE,0,2413,2413,"",
+20261127T215004Z-0136dd,2026-11-27T21:50:04.000000+0000,live,station_info,I04 duplicate short_name,REMOVE,0,2413,2413,"",
+20261127T215004Z-0136dd,2026-11-27T21:50:04.000000+0000,live,station_status,S01 station not installed,REMOVE,44,2519,2475,"",
+20261127T215004Z-0136dd,2026-11-27T21:50:04.000000+0000,live,station_status,S02 stale status (> 60 min old),REMOVE,34,2475,2441,"",
+20261128T034257Z-332c06,2026-11-28T03:42:57.000000+0000,live,station_info,I01 non-public region (8D / IC HQ / testzone),REMOVE,0,2519,2519,"",
+20261128T034257Z-332c06,2026-11-28T03:42:57.000000+0000,live,station_info,I01b out-of-scope region (Jersey City / Hoboken),REMOVE,106,2519,2413,"",
+20261128T034257Z-332c06,2026-11-28T03:42:57.000000+0000,live,station_info,I02 test/depot/lab station name,REMOVE,0,2413,2413,"",
+20261128T034257Z-332c06,2026-11-28T03:42:57.000000+0000,live,station_info,I03 missing short_name (cannot join trips),REMOVE,0,2413,2413,"",
+20261128T034257Z-332c06,2026-11-28T03:42:57.000000+0000,live,station_info,I04 duplicate short_name,REMOVE,0,2413,2413,"",
+20261128T034257Z-332c06,2026-11-28T03:42:57.000000+0000,live,station_status,S01 station not installed,REMOVE,44,2519,2475,"",
+20261128T034257Z-332c06,2026-11-28T03:42:57.000000+0000,live,station_status,S02 stale status (> 60 min old),REMOVE,40,2475,2435,"",
+20261128T124159Z-b89346,2026-11-28T12:41:59.000000+0000,live,station_info,I01 non-public region (8D / IC HQ / testzone),REMOVE,0,2519,2519,"",
+20261128T124159Z-b89346,2026-11-28T12:41:59.000000+0000,live,station_info,I01b out-of-scope region (Jersey City / Hoboken),REMOVE,106,2519,2413,"",
+20261128T124159Z-b89346,2026-11-28T12:41:59.000000+0000,live,station_info,I02 test/depot/lab station name,REMOVE,0,2413,2413,"",
+20261128T124159Z-b89346,2026-11-28T12:41:59.000000+0000,live,station_info,I03 missing short_name (cannot join trips),REMOVE,0,2413,2413,"",
+20261128T124159Z-b89346,2026-11-28T12:41:59.000000+0000,live,station_info,I04 duplicate short_name,REMOVE,0,2413,2413,"",
+20261128T124159Z-b89346,2026-11-28T12:41:59.000000+0000,live,station_status,S01 station not installed,REMOVE,44,2519,2475,"",
+20261128T124159Z-b89346,2026-11-28T12:41:59.000000+0000,live,station_status,S02 stale status (> 60 min old),REMOVE,46,2475,2429,"",
+20261128T204434Z-c5827d,2026-11-28T20:44:34.000000+0000,live,station_info,I01 non-public region (8D / IC HQ / testzone),REMOVE,0,2519,2519,"",
+20261128T204434Z-c5827d,2026-11-28T20:44:34.000000+0000,live,station_info,I01b out-of-scope region (Jersey City / Hoboken),REMOVE,106,2519,2413,"",
+20261128T204434Z-c5827d,2026-11-28T20:44:34.000000+0000,live,station_info,I02 test/depot/lab station name,REMOVE,0,2413,2413,"",
+20261128T204434Z-c5827d,2026-11-28T20:44:34.000000+0000,live,station_info,I03 missing short_name (cannot join trips),REMOVE,0,2413,2413,"",
+20261128T204434Z-c5827d,2026-11-28T20:44:34.000000+0000,live,station_info,I04 duplicate short_name,REMOVE,0,2413,2413,"",
+20261128T204434Z-c5827d,2026-11-28T20:44:34.000000+0000,live,station_status,S01 station not installed,REMOVE,44,2519,2475,"",
+20261128T204434Z-c5827d,2026-11-28T20:44:34.000000+0000,live,station_status,S02 stale status (> 60 min old),REMOVE,43,2475,2432,"",
+20261129T015132Z-fb66ba,2026-11-29T01:51:32.000000+0000,live,station_info,I01 non-public region (8D / IC HQ / testzone),REMOVE,0,2519,2519,"",
+20261129T015132Z-fb66ba,2026-11-29T01:51:32.000000+0000,live,station_info,I01b out-of-scope region (Jersey City / Hoboken),REMOVE,106,2519,2413,"",
+20261129T015132Z-fb66ba,2026-11-29T01:51:32.000000+0000,live,station_info,I02 test/depot/lab station name,REMOVE,0,2413,2413,"",
+20261129T015132Z-fb66ba,2026-11-29T01:51:32.000000+0000,live,station_info,I03 missing short_name (cannot join trips),REMOVE,0,2413,2413,"",
+20261129T015132Z-fb66ba,2026-11-29T01:51:32.000000+0000,live,station_info,I04 duplicate short_name,REMOVE,0,2413,2413,"",
+20261129T015132Z-fb66ba,2026-11-29T01:51:32.000000+0000,live,station_status,S01 station not installed,REMOVE,44,2519,2475,"",
+20261129T015132Z-fb66ba,2026-11-29T01:51:32.000000+0000,live,station_status,S02 stale status (> 60 min old),REMOVE,37,2475,2438,"",
+20261129T095038Z-ecdb90,2026-11-29T09:50:38.000000+0000,live,station_info,I01 non-public region (8D / IC HQ / testzone),REMOVE,0,2519,2519,"",
+20261129T095038Z-ecdb90,2026-11-29T09:50:38.000000+0000,live,station_info,I01b out-of-scope region (Jersey City / Hoboken),REMOVE,106,2519,2413,"",
+20261129T095038Z-ecdb90,2026-11-29T09:50:38.000000+0000,live,station_info,I02 test/depot/lab station name,REMOVE,0,2413,2413,"",
+20261129T095038Z-ecdb90,2026-11-29T09:50:38.000000+0000,live,station_info,I03 missing short_name (cannot join trips),REMOVE,0,2413,2413,"",
+20261129T095038Z-ecdb90,2026-11-29T09:50:38.000000+0000,live,station_info,I04 duplicate short_name,REMOVE,0,2413,2413,"",
+20261129T095038Z-ecdb90,2026-11-29T09:50:38.000000+0000,live,station_status,S01 station not installed,REMOVE,44,2519,2475,"",
+20261129T095038Z-ecdb90,2026-11-29T09:50:38.000000+0000,live,station_status,S02 stale status (> 60 min old),REMOVE,35,2475,2440,"",
+20261129T183013Z-d23582,2026-11-29T18:30:13.000000+0000,live,station_info,I01 non-public region (8D / IC HQ / testzone),REMOVE,0,2519,2519,"",
+20261129T183013Z-d23582,2026-11-29T18:30:13.000000+0000,live,station_info,I01b out-of-scope region (Jersey City / Hoboken),REMOVE,106,2519,2413,"",
+20261129T183013Z-d23582,2026-11-29T18:30:13.000000+0000,live,station_info,I02 test/depot/lab station name,REMOVE,0,2413,2413,"",
+20261129T183013Z-d23582,2026-11-29T18:30:13.000000+0000,live,station_info,I03 missing short_name (cannot join trips),REMOVE,0,2413,2413,"",
+20261129T183013Z-d23582,2026-11-29T18:30:13.000000+0000,live,station_info,I04 duplicate short_name,REMOVE,0,2413,2413,"",
+20261129T183013Z-d23582,2026-11-29T18:30:13.000000+0000,live,station_status,S01 station not installed,REMOVE,44,2519,2475,"",
+20261129T183013Z-d23582,2026-11-29T18:30:13.000000+0000,live,station_status,S02 stale status (> 60 min old),REMOVE,31,2475,2444,"",
+20261130T004201Z-dcc6b6,2026-11-30T00:42:01.000000+0000,live,station_info,I01 non-public region (8D / IC HQ / testzone),REMOVE,0,2519,2519,"",
+20261130T004201Z-dcc6b6,2026-11-30T00:42:01.000000+0000,live,station_info,I01b out-of-scope region (Jersey City / Hoboken),REMOVE,106,2519,2413,"",
+20261130T004201Z-dcc6b6,2026-11-30T00:42:01.000000+0000,live,station_info,I02 test/depot/lab station name,REMOVE,0,2413,2413,"",
+20261130T004201Z-dcc6b6,2026-11-30T00:42:01.000000+0000,live,station_info,I03 missing short_name (cannot join trips),REMOVE,0,2413,2413,"",
+20261130T004201Z-dcc6b6,2026-11-30T00:42:01.000000+0000,live,station_info,I04 duplicate short_name,REMOVE,0,2413,2413,"",
+20261130T004201Z-dcc6b6,2026-11-30T00:42:01.000000+0000,live,station_status,S01 station not installed,REMOVE,44,2519,2475,"",
+20261130T004201Z-dcc6b6,2026-11-30T00:42:01.000000+0000,live,station_status,S02 stale status (> 60 min old),REMOVE,33,2475,2442,"",
+20261130T092655Z-f8bfb1,2026-11-30T09:26:55.000000+0000,live,station_info,I01 non-public region (8D / IC HQ / testzone),REMOVE,0,2519,2519,"",
+20261130T092655Z-f8bfb1,2026-11-30T09:26:55.000000+0000,live,station_info,I01b out-of-scope region (Jersey City / Hoboken),REMOVE,106,2519,2413,"",
+20261130T092655Z-f8bfb1,2026-11-30T09:26:55.000000+0000,live,station_info,I02 test/depot/lab station name,REMOVE,0,2413,2413,"",
+20261130T092655Z-f8bfb1,2026-11-30T09:26:55.000000+0000,live,station_info,I03 missing short_name (cannot join trips),REMOVE,0,2413,2413,"",
+20261130T092655Z-f8bfb1,2026-11-30T09:26:55.000000+0000,live,station_info,I04 duplicate short_name,REMOVE,0,2413,2413,"",
+20261130T092655Z-f8bfb1,2026-11-30T09:26:55.000000+0000,live,station_status,S01 station not installed,REMOVE,44,2519,2475,"",
+20261130T092655Z-f8bfb1,2026-11-30T09:26:55.000000+0000,live,station_status,S02 stale status (> 60 min old),REMOVE,24,2475,2451,"",
+20261130T225041Z-338cab,2026-11-30T22:50:41.000000+0000,live,station_info,I01 non-public region (8D / IC HQ / testzone),REMOVE,0,2519,2519,"",
+20261130T225041Z-338cab,2026-11-30T22:50:41.000000+0000,live,station_info,I01b out-of-scope region (Jersey City / Hoboken),REMOVE,106,2519,2413,"",
+20261130T225041Z-338cab,2026-11-30T22:50:41.000000+0000,live,station_info,I02 test/depot/lab station name,REMOVE,0,2413,2413,"",
+20261130T225041Z-338cab,2026-11-30T22:50:41.000000+0000,live,station_info,I03 missing short_name (cannot join trips),REMOVE,0,2413,2413,"",
+20261130T225041Z-338cab,2026-11-30T22:50:41.000000+0000,live,station_info,I04 duplicate short_name,REMOVE,0,2413,2413,"",
+20261130T225041Z-338cab,2026-11-30T22:50:41.000000+0000,live,station_status,S01 station not installed,REMOVE,43,2519,2476,"",
+20261130T225041Z-338cab,2026-11-30T22:50:41.000000+0000,live,station_status,S02 stale status (> 60 min old),REMOVE,26,2476,2450,"",
+20261201T112943Z-1d537e,2026-12-01T11:29:43.000000+0000,live,station_info,I01 non-public region (8D / IC HQ / testzone),REMOVE,0,2519,2519,"",
+20261201T112943Z-1d537e,2026-12-01T11:29:43.000000+0000,live,station_info,I01b out-of-scope region (Jersey City / Hoboken),REMOVE,106,2519,2413,"",
+20261201T112943Z-1d537e,2026-12-01T11:29:43.000000+0000,live,station_info,I02 test/depot/lab station name,REMOVE,0,2413,2413,"",
+20261201T112943Z-1d537e,2026-12-01T11:29:43.000000+0000,live,station_info,I03 missing short_name (cannot join trips),REMOVE,0,2413,2413,"",
+20261201T112943Z-1d537e,2026-12-01T11:29:43.000000+0000,live,station_info,I04 duplicate short_name,REMOVE,0,2413,2413,"",
+20261201T112943Z-1d537e,2026-12-01T11:29:43.000000+0000,live,station_status,S01 station not installed,REMOVE,43,2519,2476,"",
+20261201T112943Z-1d537e,2026-12-01T11:29:43.000000+0000,live,station_status,S02 stale status (> 60 min old),REMOVE,16,2476,2460,"",
+20261202T092138Z-d40137,2026-12-02T09:21:38.000000+0000,live,station_info,I01 non-public region (8D / IC HQ / testzone),REMOVE,0,2519,2519,"",
+20261202T092138Z-d40137,2026-12-02T09:21:38.000000+0000,live,station_info,I01b out-of-scope region (Jersey City / Hoboken),REMOVE,106,2519,2413,"",
+20261202T092138Z-d40137,2026-12-02T09:21:38.000000+0000,live,station_info,I02 test/depot/lab station name,REMOVE,0,2413,2413,"",
+20261202T092138Z-d40137,2026-12-02T09:21:38.000000+0000,live,station_info,I03 missing short_name (cannot join trips),REMOVE,0,2413,2413,"",
+20261202T092138Z-d40137,2026-12-02T09:21:38.000000+0000,live,station_info,I04 duplicate short_name,REMOVE,0,2413,2413,"",
+20261202T092138Z-d40137,2026-12-02T09:21:38.000000+0000,live,station_status,S01 station not installed,REMOVE,40,2519,2479,"",
+20261202T092138Z-d40137,2026-12-02T09:21:38.000000+0000,live,station_status,S02 stale status (> 60 min old),REMOVE,19,2479,2460,"",
+20261203T115524Z-09162d,2026-12-03T11:55:24.000000+0000,live,station_info,I01 non-public region (8D / IC HQ / testzone),REMOVE,0,2519,2519,"",
+20261203T115524Z-09162d,2026-12-03T11:55:24.000000+0000,live,station_info,I01b out-of-scope region (Jersey City / Hoboken),REMOVE,106,2519,2413,"",
+20261203T115524Z-09162d,2026-12-03T11:55:24.000000+0000,live,station_info,I02 test/depot/lab station name,REMOVE,0,2413,2413,"",
+20261203T115524Z-09162d,2026-12-03T11:55:24.000000+0000,live,station_info,I03 missing short_name (cannot join trips),REMOVE,0,2413,2413,"",
+20261203T115524Z-09162d,2026-12-03T11:55:24.000000+0000,live,station_info,I04 duplicate short_name,REMOVE,0,2413,2413,"",
+20261203T115524Z-09162d,2026-12-03T11:55:24.000000+0000,live,station_status,S01 station not installed,REMOVE,43,2519,2476,"",
+20261203T115524Z-09162d,2026-12-03T11:55:24.000000+0000,live,station_status,S02 stale status (> 60 min old),REMOVE,27,2476,2449,"",
+20261204T073038Z-d91033,2026-12-04T07:30:38.000000+0000,live,station_info,I01 non-public region (8D / IC HQ / testzone),REMOVE,0,2519,2519,"",
+20261204T073038Z-d91033,2026-12-04T07:30:38.000000+0000,live,station_info,I01b out-of-scope region (Jersey City / Hoboken),REMOVE,106,2519,2413,"",
+20261204T073038Z-d91033,2026-12-04T07:30:38.000000+0000,live,station_info,I02 test/depot/lab station name,REMOVE,0,2413,2413,"",
+20261204T073038Z-d91033,2026-12-04T07:30:38.000000+0000,live,station_info,I03 missing short_name (cannot join trips),REMOVE,0,2413,2413,"",
+20261204T073038Z-d91033,2026-12-04T07:30:38.000000+0000,live,station_info,I04 duplicate short_name,REMOVE,0,2413,2413,"",
+20261204T073038Z-d91033,2026-12-04T07:30:38.000000+0000,live,station_status,S01 station not installed,REMOVE,42,2519,2477,"",
+20261204T073038Z-d91033,2026-12-04T07:30:38.000000+0000,live,station_status,S02 stale status (> 60 min old),REMOVE,28,2477,2449,"",
+20261204T163856Z-1117a0,2026-12-04T16:38:56.000000+0000,live,station_info,I01 non-public region (8D / IC HQ / testzone),REMOVE,0,2519,2519,"",
+20261204T163856Z-1117a0,2026-12-04T16:38:56.000000+0000,live,station_info,I01b out-of-scope region (Jersey City / Hoboken),REMOVE,106,2519,2413,"",
+20261204T163856Z-1117a0,2026-12-04T16:38:56.000000+0000,live,station_info,I02 test/depot/lab station name,REMOVE,0,2413,2413,"",
+20261204T163856Z-1117a0,2026-12-04T16:38:56.000000+0000,live,station_info,I03 missing short_name (cannot join trips),REMOVE,0,2413,2413,"",
+20261204T163856Z-1117a0,2026-12-04T16:38:56.000000+0000,live,station_info,I04 duplicate short_name,REMOVE,0,2413,2413,"",
+20261204T163856Z-1117a0,2026-12-04T16:38:56.000000+0000,live,station_status,S01 station not installed,REMOVE,44,2519,2475,"",
+20261204T163856Z-1117a0,2026-12-04T16:38:56.000000+0000,live,station_status,S02 stale status (> 60 min old),REMOVE,29,2475,2446,"",
+20261204T233906Z-f90da9,2026-12-04T23:39:06.000000+0000,live,station_info,I01 non-public region (8D / IC HQ / testzone),REMOVE,0,2520,2520,"",
+20261204T233906Z-f90da9,2026-12-04T23:39:06.000000+0000,live,station_info,I01b out-of-scope region (Jersey City / Hoboken),REMOVE,106,2520,2414,"",
+20261204T233906Z-f90da9,2026-12-04T23:39:06.000000+0000,live,station_info,I02 test/depot/lab station name,REMOVE,0,2414,2414,"",
+20261204T233906Z-f90da9,2026-12-04T23:39:06.000000+0000,live,station_info,I03 missing short_name (cannot join trips),REMOVE,0,2414,2414,"",
+20261204T233906Z-f90da9,2026-12-04T23:39:06.000000+0000,live,station_info,I04 duplicate short_name,REMOVE,0,2414,2414,"",
+20261204T233906Z-f90da9,2026-12-04T23:39:06.000000+0000,live,station_status,S01 station not installed,REMOVE,44,2520,2476,"",
+20261204T233906Z-f90da9,2026-12-04T23:39:06.000000+0000,live,station_status,S02 stale status (> 60 min old),REMOVE,22,2476,2454,"",
+20261205T055730Z-741a89,2026-12-05T05:57:30.000000+0000,live,station_info,I01 non-public region (8D / IC HQ / testzone),REMOVE,0,2520,2520,"",
+20261205T055730Z-741a89,2026-12-05T05:57:30.000000+0000,live,station_info,I01b out-of-scope region (Jersey City / Hoboken),REMOVE,106,2520,2414,"",
+20261205T055730Z-741a89,2026-12-05T05:57:30.000000+0000,live,station_info,I02 test/depot/lab station name,REMOVE,0,2414,2414,"",
+20261205T055730Z-741a89,2026-12-05T05:57:30.000000+0000,live,station_info,I03 missing short_name (cannot join trips),REMOVE,0,2414,2414,"",
+20261205T055730Z-741a89,2026-12-05T05:57:30.000000+0000,live,station_info,I04 duplicate short_name,REMOVE,0,2414,2414,"",
+20261205T055730Z-741a89,2026-12-05T05:57:30.000000+0000,live,station_status,S01 station not installed,REMOVE,44,2520,2476,"",
+20261205T055730Z-741a89,2026-12-05T05:57:30.000000+0000,live,station_status,S02 stale status (> 60 min old),REMOVE,28,2476,2448,"",
