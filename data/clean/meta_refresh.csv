@@ -1,0 +1,2 @@
+last_successful_run_utc,last_run_id,last_mode,last_live_snapshot_utc,snapshots_kept,trip_window_start,trip_window_end,last_trip_refresh_utc
+2026-12-26T14:00:58+00:00,20261226T140058Z-4f9ee4,live,2026-12-26T14:00:38+00:00,50,2026-10-01,2026-10-31,2026-12-05T17:38:55+00:00

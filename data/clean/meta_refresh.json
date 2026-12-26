@@ -1,0 +1,10 @@
+{
+  "last_successful_run_utc": "2026-12-26T14:00:58+00:00",
+  "last_run_id": "20261226T140058Z-4f9ee4",
+  "last_mode": "live",
+  "last_live_snapshot_utc": "2026-12-26T14:00:38+00:00",
+  "snapshots_kept": 50,
+  "trip_window_start": "2026-10-01",
+  "trip_window_end": "2026-10-31",
+  "last_trip_refresh_utc": "2026-12-05T17:38:55+00:00"
+}
